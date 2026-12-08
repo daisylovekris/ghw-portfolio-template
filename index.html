@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A clean, single-page portfolio template. Replace the placeholders with your own work.">
+  <title>Your Name — Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="logo" href="#">Your<span>Name</span></a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <p class="hero-eyebrow">Hello, I'm</p>
+      <h1>Your Name</h1>
+      <p class="hero-role">Front-End Developer &amp; Designer</p>
+      <p class="hero-intro">
+        I build clean, accessible websites and interfaces.
+        This is a simple one-page portfolio template — swap in your own
+        name, photo, and projects, and it's yours.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects">View my work</a>
+        <a class="btn btn-ghost" href="#contact">Get in touch</a>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section about">
+      <h2>About</h2>
+      <p>
+        I'm a developer who cares about the details: readable code, fast pages,
+        and interfaces that feel good to use. I enjoy turning rough ideas into
+        finished, polished products — from the first sketch to the final deploy.
+      </p>
+      <ul class="skills">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Responsive Design</li>
+        <li>Git &amp; GitHub</li>
+        <li>Accessibility</li>
+      </ul>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section projects">
+      <h2>Projects</h2>
+      <p class="section-lead">A few things I've built. Replace these cards with your own work.</p>
+      <div class="project-grid">
+        <article class="card">
+          <div class="card-thumb thumb-1" aria-hidden="true"></div>
+          <h3>Project One</h3>
+          <p>A short, honest description of what this project does and why it matters.</p>
+          <p class="card-tags">HTML · CSS · JavaScript</p>
+          <a class="card-link" href="#">View project &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-thumb thumb-2" aria-hidden="true"></div>
+          <h3>Project Two</h3>
+          <p>A short, honest description of what this project does and why it matters.</p>
+          <p class="card-tags">HTML · CSS · JavaScript</p>
+          <a class="card-link" href="#">View project &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-thumb thumb-3" aria-hidden="true"></div>
+          <h3>Project Three</h3>
+          <p>A short, honest description of what this project does and why it matters.</p>
+          <p class="card-tags">HTML · CSS · JavaScript</p>
+          <a class="card-link" href="#">View project &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-thumb thumb-4" aria-hidden="true"></div>
+          <h3>Project Four</h3>
+          <p>A short, honest description of what this project does and why it matters.</p>
+          <p class="card-tags">HTML · CSS · JavaScript</p>
+          <a class="card-link" href="#">View project &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-thumb thumb-5" aria-hidden="true"></div>
+          <h3>Project Five</h3>
+          <p>A short, honest description of what this project does and why it matters.</p>
+          <p class="card-tags">HTML · CSS · JavaScript</p>
+          <a class="card-link" href="#">View project &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-thumb thumb-6" aria-hidden="true"></div>
+          <h3>Project Six</h3>
+          <p>A short, honest description of what this project does and why it matters.</p>
+          <p class="card-tags">HTML · CSS · JavaScript</p>
+          <a class="card-link" href="#">View project &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact">
+      <h2>Contact</h2>
+      <p class="section-lead">
+        Have a project in mind, or just want to say hello?
+        My inbox is always open.
+      </p>
+      <form class="contact-form" id="contact-form">
+        <label>
+          Name
+          <input type="text" name="name" placeholder="Your name" required>
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" placeholder="you@example.com" required>
+        </label>
+        <label>
+          Message
+          <textarea name="message" rows="5" placeholder="Hi! I'd love to talk about…" required></textarea>
+        </label>
+        <button class="btn btn-primary" type="submit">Send message</button>
+        <p class="form-note" id="form-note" role="status"></p>
+      </form>
+      <p class="contact-alt">
+        Prefer email directly? Write to
+        <a href="mailto:hello@example.com">hello@example.com</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Your Name. Built with plain HTML, CSS &amp; JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
